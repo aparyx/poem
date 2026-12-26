@@ -1,8 +1,8 @@
 const ORIGIN = "https://aprashanna.com.np";
 const PATHS = [
-  { title: "Love, Belief & Letting Go", note: "Three pieces about what we believe, what hurts, and what it takes to begin again.", image: "https://images.unsplash.com/photo-1755401106338-fb095e1e3399?auto=format&fit=crop&w=900&q=80", imageAlt: "A dried flower resting on a stack of old books", credit: "Anya Chernykh / Unsplash", creditUrl: "https://unsplash.com/photos/dried-flower-resting-on-old-books-TjKvUi3Udx0", ids: ["love-rests-upon-belief-20261109", "the-broken-man", "another-beginning-20261115"] },
-  { title: "The Weight of Being Human", note: "From feeling like nothing to asking what makes us human.", image: "https://images.unsplash.com/photo-1756993263826-9b4bae15e2b2?auto=format&fit=crop&w=900&q=80", imageAlt: "An old desk with an inkwell and scattered papers", credit: "K. K. / Unsplash", creditUrl: "https://unsplash.com/photos/old-desk-with-books-inkwell-and-papers-znh0IwsP4kU", ids: ["a-man-with-nothing", "the-sin-we-hate", "what-a-life-we-live", "when-a-human-loses-his-tears", "the-cruelty-of-kindness"] },
-  { title: "The Quiet Things We Carry", note: "Clouds, dreams, and the thoughts that don't quite leave.", image: "https://images.unsplash.com/photo-1520052600632-67420194a58f?auto=format&fit=crop&w=900&q=80", imageAlt: "A shaded path through a forest", credit: "Jeff Finley / Unsplash", creditUrl: "https://unsplash.com/photos/forest-trees-with-pathway-FfGSxv4lITs", ids: ["the-girl-in-my-dream", "clouds-20261109", "on-fragments", "another-horizon"] }
+  { title: "Love, Belief & Letting Go", note: "Three pieces about what we believe, what hurts, and what it takes to begin again.", image: "https://images.unsplash.com/photo-1755401106338-fb095e1e3399?auto=format&fit=crop&w=720&q=76", imageAlt: "A dried flower resting on a stack of old books", credit: "Anya Chernykh / Unsplash", creditUrl: "https://unsplash.com/photos/dried-flower-resting-on-old-books-TjKvUi3Udx0", ids: ["love-rests-upon-belief-20261109", "the-broken-man", "another-beginning-20261115"] },
+  { title: "The Weight of Being Human", note: "From feeling like nothing to asking what makes us human.", image: "https://images.unsplash.com/photo-1756993263826-9b4bae15e2b2?auto=format&fit=crop&w=720&q=76", imageAlt: "An old desk with an inkwell and scattered papers", credit: "K. K. / Unsplash", creditUrl: "https://unsplash.com/photos/old-desk-with-books-inkwell-and-papers-znh0IwsP4kU", ids: ["a-man-with-nothing", "the-sin-we-hate", "what-a-life-we-live", "when-a-human-loses-his-tears", "the-cruelty-of-kindness"] },
+  { title: "The Quiet Things We Carry", note: "Clouds, dreams, and the thoughts that don't quite leave.", image: "https://images.unsplash.com/photo-1520052600632-67420194a58f?auto=format&fit=crop&w=720&q=76", imageAlt: "A shaded path through a forest", credit: "Jeff Finley / Unsplash", creditUrl: "https://unsplash.com/photos/forest-trees-with-pathway-FfGSxv4lITs", ids: ["the-girl-in-my-dream", "clouds-20261109", "on-fragments", "another-horizon"] }
 ];
 const esc = (value) => String(value ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const categoryLabel = (value) => ({ poetry: "POETRY", fiction: "FICTION", fragments: "FRAGMENT" }[value] || "WRITING");
@@ -38,7 +38,7 @@ export async function onRequestGet({ env }) {
     </article>`;
   }).filter(Boolean).join("");
   const html = `<!doctype html><html lang="en"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#151512">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#151512"><link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <meta name="description" content="Follow a few reading paths through The Unquiet Archive. Invitations across poems, fiction and fragments, not genre rules.">
 <link rel="canonical" href="${ORIGIN}/paths">
 <title>Reading Paths — The Unquiet Archive</title>
@@ -55,7 +55,7 @@ export async function onRequestGet({ env }) {
 <div class="page-heading"><p class="micro">READING PATHS</p><h1>Follow a<br><i>thread.</i></h1><p class="page-intro">I put these pieces together because they seem to speak to one another. Read them in order, or don't.</p></div>
 <section class="path-grid" aria-label="Curated reading paths">${renderedPaths || '<p class="empty-state">The paths are still taking shape. The full archive is open in the meantime.</p>'}</section>
 <section class="chance-panel">
-  <figure class="chance-image"><img src="https://images.unsplash.com/photo-1597591406871-b57baac13802?auto=format&fit=crop&w=900&q=80" alt="Dice resting on a wooden table" loading="lazy"></figure>
+  <figure class="chance-image"><img src="https://images.unsplash.com/photo-1597591406871-b57baac13802?auto=format&fit=crop&w=720&q=76" alt="Dice resting on a wooden table" loading="lazy"></figure>
   <div class="chance-copy"><p class="micro">NO PLAN REQUIRED</p><h2>Leave it to<br><i>chance.</i></h2><p>A random page from anywhere in the archive. See where you land.</p><a class="chance-link" href="/random">PICK A PAGE FOR ME <span>↗</span></a></div>
 </section>
 </main><footer class="footer wrap"><a class="brand" href="/">ad<span>.</span></a><span>AN ARCHIVE OF WORDS & OTHERWISE</span><span>© <b>2026</b> AD</span></footer><script src="/js/main.js?v=20261115editorial" defer></script></body></html>`;
