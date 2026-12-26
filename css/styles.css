@@ -1,19 +1,21 @@
 :root{
   color-scheme:dark;
-  --bg:#151512;
-  --surface:#1d1c17;
-  --paper:#201f19;
-  --ink:#e9e2d6;
-  --muted:#aaa193;
-  --faint:#81796d;
-  --line:#39362e;
-  --accent:#c2a477;
-  --accent-soft:#8e7860;
-  --serif:"Cormorant Garamond",Georgia,serif;
-  --sans:"DM Sans",Arial,sans-serif;
-  --mono:"DM Mono",monospace;
-  --g:clamp(22px,4vw,56px);
-  --max:1320px;
+  --bg:#17130f;
+  --surface:#211a14;
+  --paper:#d8c8aa;
+  --ink:#eee4d2;
+  --muted:#b9aa91;
+  --faint:#8e7c63;
+  --line:#55432f;
+  --accent:#c49a62;
+  --accent-soft:#94734b;
+  --serif:"Newsreader",Georgia,serif;
+  --sans:"IBM Plex Sans",Arial,sans-serif;
+  --mono:"IBM Plex Mono",monospace;
+  --g:clamp(22px,4.4vw,64px);
+  --max:1280px;
+  --library-glow:rgba(164,126,78,.075);
+  --library-shadow:rgba(5,6,5,.34);
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:84px}
@@ -340,22 +342,7 @@ nav a:hover,.text-link:hover{color:var(--accent)}
 
 
 /* The Unquiet Archive: quieter, more personal editorial system */
-:root{
-  --bg:#171713;
-  --surface:#201f1a;
-  --paper:#24221c;
-  --ink:#e7dfd1;
-  --muted:#aca292;
-  --faint:#817968;
-  --line:#3b372f;
-  --accent:#b58d61;
-  --accent-soft:#8c7152;
-  --serif:"Newsreader",Georgia,serif;
-  --sans:"IBM Plex Sans",Arial,sans-serif;
-  --mono:"IBM Plex Mono",monospace;
-  --max:1280px;
-  --g:clamp(22px,4.4vw,64px);
-}
+
 html{background:var(--bg)}
 body{
   background:var(--bg);
@@ -920,10 +907,7 @@ main{position:relative}
 
 
 /* Atmospheric library direction: reversible visual experiment, kept on its own branch. */
-:root{
-  --library-glow:rgba(164,126,78,.075);
-  --library-shadow:rgba(5,6,5,.34);
-}
+
 body{
   background-image:
     radial-gradient(ellipse at 82% 14%,var(--library-glow),transparent 34%),
@@ -965,17 +949,7 @@ body{
 
 
 /* THE READING ROOM: a more tangible, dreamlike library atmosphere */
-:root{
-  --bg:#17130f;
-  --surface:#211a14;
-  --paper:#d8c8aa;
-  --ink:#eee4d2;
-  --muted:#b9aa91;
-  --faint:#8e7c63;
-  --line:#55432f;
-  --accent:#c49a62;
-  --accent-soft:#94734b;
-}
+
 html{background:#17130f}
 body{
   background-color:#17130f;

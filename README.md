@@ -33,3 +33,7 @@ Create these under Pages > Settings > Variables and Secrets for Production (and 
 ## Licensing
 
 The original website code is MIT-licensed. The poems, fiction, and fragments are not included in that license and remain the author's work. See [RIGHTS.md](./RIGHTS.md) for the font and content rights summary.
+
+## Analytics
+
+Google Tag Manager is the single analytics loader used by public pages. Configure the GA4 Google tag for measurement ID `G-CX700WJ4RW` inside container `GTM-NNZZZ7MR`; do not add a second standalone `gtag.js` snippet to page templates. The shared loader lives at `/js/gtm.js`. Cloudflare Web Analytics remains configured separately at the Pages project level.
