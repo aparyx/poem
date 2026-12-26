@@ -1320,3 +1320,26 @@ nav a:hover{color:#e0b77b}
   .collection-card p{font-size:11px}
   .collection-card .card-foot{margin-top:12px}
 }
+
+
+/* Phone hero: restore a readable single-column composition. */
+@media(max-width:700px){
+  .hero-grid{
+    grid-template-columns:minmax(0,1fr);
+    align-items:start;
+    gap:25px;
+  }
+  .hero-copy{max-width:none}
+  .hero-deck{max-width:min(100%,38ch)}
+  .hero-photo{
+    width:100%;
+    height:clamp(230px,66vw,340px);
+    margin:0;
+  }
+  .hero-photo img{
+    display:block;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+  }
+}

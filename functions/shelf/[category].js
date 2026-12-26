@@ -1,9 +1,9 @@
 const ORIGIN = "https://aprashanna.com.np";
 const LABELS = { poetry: "Poetry", fiction: "Fiction", fragments: "Fragments" };
 const SHELF_VISUALS = {
-  poetry: { src: "https://images.unsplash.com/photo-1755401106338-fb095e1e3399?auto=format&fit=crop&w=1400&q=82", alt: "A dried flower resting on old books", credit: "Anya Chernykh / Unsplash", creditUrl: "https://unsplash.com/photos/dried-flower-resting-on-old-books-TjKvUi3Udx0" },
-  fiction: { src: "https://images.unsplash.com/photo-1770131748870-d5c659ea1434?auto=format&fit=crop&w=1400&q=82", alt: "An ornate library with tall bookshelves and a large window", credit: "Ahmet Yüksek / Unsplash", creditUrl: "https://unsplash.com/photos/an-ornate-library-with-tall-bookshelves-and-a-large-window-Wpi64lSw_Z0" },
-  fragments: { src: "https://images.unsplash.com/photo-1756993263826-9b4bae15e2b2?auto=format&fit=crop&w=1400&q=82", alt: "An old desk with an inkwell and scattered papers", credit: "K. K. / Unsplash", creditUrl: "https://unsplash.com/photos/old-desk-with-books-inkwell-and-papers-znh0IwsP4kU" }
+  poetry: { src: "https://images.unsplash.com/photo-1755401106338-fb095e1e3399?auto=format&fit=crop&w=1000&q=78", alt: "A dried flower resting on old books", credit: "Anya Chernykh / Unsplash", creditUrl: "https://unsplash.com/photos/dried-flower-resting-on-old-books-TjKvUi3Udx0" },
+  fiction: { src: "https://images.unsplash.com/photo-1770131748870-d5c659ea1434?auto=format&fit=crop&w=1000&q=78", alt: "An ornate library with tall bookshelves and a large window", credit: "Ahmet Yüksek / Unsplash", creditUrl: "https://unsplash.com/photos/an-ornate-library-with-tall-bookshelves-and-a-large-window-Wpi64lSw_Z0" },
+  fragments: { src: "https://images.unsplash.com/photo-1756993263826-9b4bae15e2b2?auto=format&fit=crop&w=1000&q=78", alt: "An old desk with an inkwell and scattered papers", credit: "K. K. / Unsplash", creditUrl: "https://unsplash.com/photos/old-desk-with-books-inkwell-and-papers-znh0IwsP4kU" }
 };
 const DESCRIPTIONS = {
   poetry: "Original poems on love, loneliness, memory, humanity, grief, and the difficult business of being alive.",
@@ -35,7 +35,7 @@ export async function onRequestGet({ params, env }) {
 <!-- Google Tag Manager -->
 <script src="/js/gtm.js" defer></script>
 <!-- End Google Tag Manager --><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#151512"><meta name="description" content="${esc(description)}"><link rel="canonical" href="${url}">
+<meta name="theme-color" content="#151512"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><meta name="description" content="${esc(description)}"><link rel="canonical" href="${url}">
 <meta property="og:type" content="website"><meta property="og:site_name" content="The Unquiet Archive"><meta property="og:title" content="${title} — The Unquiet Archive"><meta property="og:description" content="${esc(description)}"><meta property="og:url" content="${url}">
 <title>${title} — The Unquiet Archive</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&display=swap" rel="stylesheet">

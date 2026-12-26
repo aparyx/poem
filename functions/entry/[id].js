@@ -44,7 +44,7 @@ export async function onRequestGet({ params, env }) {
 <!-- Google Tag Manager -->
 <script src="/js/gtm.js" defer></script>
 <!-- End Google Tag Manager --><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#151512"><meta name="description" content="${description}">
+<meta name="theme-color" content="#151512"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><meta name="description" content="${description}">
 <link rel="canonical" href="${url}"><meta property="og:type" content="article"><meta property="og:site_name" content="The Unquiet Archive">
 <meta property="og:title" content="${title} — The Unquiet Archive"><meta property="og:description" content="${description}"><meta property="og:url" content="${url}">
 <meta name="twitter:card" content="summary"><meta name="twitter:title" content="${title} — The Unquiet Archive"><meta name="twitter:description" content="${description}">
