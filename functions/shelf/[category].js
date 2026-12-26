@@ -30,20 +30,10 @@ export async function onRequestGet({ params, env }) {
   const visual = SHELF_VISUALS[category];
   const html = `<!doctype html><html lang="en"><head>
 <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-CX700WJ4RW"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-CX700WJ4RW');
-</script>
+
 <!-- End Google tag -->
 <!-- Google Tag Manager -->
-<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-})(window,document,'script','dataLayer','GTM-NNZZZ7MR');</script>
+<script src="/js/gtm.js" defer></script>
 <!-- End Google Tag Manager --><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#151512"><meta name="description" content="${esc(description)}"><link rel="canonical" href="${url}">
 <meta property="og:type" content="website"><meta property="og:site_name" content="The Unquiet Archive"><meta property="og:title" content="${title} — The Unquiet Archive"><meta property="og:description" content="${esc(description)}"><meta property="og:url" content="${url}">
